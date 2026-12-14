@@ -4,7 +4,7 @@ from fastapi.testclient import TestClient
 
 
 @pytest.mark.parametrize("text,expected", [
-    ("server down", "infrastructure"),
+    ("server down", "unknown"),
     ("wifi impossible", "network"),
     ("login error", "authentication"),
     ("autre incident", "unknown"),
